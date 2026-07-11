@@ -24,9 +24,17 @@
   "name": "Mac2MacOnline",
   "description": "R2-certified IT asset disposition (ITAD) buyer of enterprise hardware — GPU servers, server memory, SSDs, Apple business fleets, Windows devices, networking, and full data center decommissions.",
   "url": "https://www.mac2maconline.com/",
-  "telephone": "+18005556222",
+  "telephone": "+15305213288",
   "email": "sales@mac2maconline.com",
   "image": "https://www.mac2maconline.com/og-default.png",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1405 Locust St",
+    "addressLocality": "Chico",
+    "addressRegion": "CA",
+    "postalCode": "95928",
+    "addressCountry": "US"
+  },
   "priceRange": "$$",
   "areaServed": "US",
   "sameAs": []
@@ -93,20 +101,24 @@ h1,h2,h3,h4{margin:0; font-weight:600; letter-spacing:-0.015em;}
 }
 .nav-inner{
   display:flex; align-items:center; justify-content:space-between;
-  height:64px; gap:20px;
+  height:84px; gap:20px;
 }
-.nav-brand{display:flex; align-items:center; gap:10px;}
-.nav-brand img{height:32px; width:auto;}
+.nav-brand-group{display:flex; align-items:center; gap:14px;}
+.nav-brand{display:flex; align-items:center;}
+.nav-brand img{height:52px; width:auto;}
+@media(max-width:520px){.nav-brand img{height:44px;}}
 .nav-r2{
-  display:none; align-items:center; gap:5px;
-  padding:3px 8px;
+  display:none; align-items:center; gap:6px;
+  padding:5px 11px;
   border:1px solid var(--green);
-  border-radius:6px;
-  font-size:9.5px; font-weight:600; letter-spacing:0.06em;
+  border-radius:7px;
+  font-size:10.5px; font-weight:700; letter-spacing:0.07em;
   color:var(--green); background:var(--green-soft);
+  transition:background .15s, border-color .15s;
 }
-@media(min-width:520px){.nav-r2{display:flex;}}
-.nav-r2 .dot{width:5px; height:5px; border-radius:50%; background:var(--green);}
+.nav-r2:hover{background:rgba(10,138,74,0.16);}
+@media(min-width:640px){.nav-r2{display:inline-flex;}}
+.nav-r2 .dot{width:6px; height:6px; border-radius:50%; background:var(--green);}
 .nav-links{display:none; align-items:center; gap:26px; font-size:14px; color:var(--text); font-weight:500;}
 @media(min-width:900px){.nav-links{display:flex;}}
 .nav-links a{color:var(--text); transition:color .15s;}
@@ -457,10 +469,12 @@ footer{background:var(--bg-alt); padding:44px 0 28px; border-top:1px solid var(-
 <body>
 <nav class="nav">
   <div class="wrap-wide nav-inner">
-    <a href="index.html" class="nav-brand" aria-label="Mac2MacOnline home">
-      <img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20220%2060%22%20width%3D%22120%22%20height%3D%2234%22%20aria-label%3D%22Mac2MacOnline%20logo%22%3E%0A%20%20%3Cg%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2CHelvetica%2CArial%2Csans-serif%22%20font-weight%3D%22600%22%3E%0A%20%20%20%20%3Ctext%20x%3D%220%22%20y%3D%2230%22%20font-size%3D%2226%22%20fill%3D%22%231D1D1F%22%20letter-spacing%3D%22-0.5%22%3EMac%3Ctspan%20fill%3D%22%231F4EE8%22%3E2%3C/tspan%3EMac%3C/text%3E%0A%20%20%20%20%3Ctext%20x%3D%222%22%20y%3D%2250%22%20font-size%3D%2213%22%20fill%3D%22%236E6E73%22%20letter-spacing%3D%221.5%22%20font-weight%3D%22500%22%3EO%20N%20L%20I%20N%20E%3C/text%3E%0A%20%20%3C/g%3E%0A%3C/svg%3E" alt="Mac2MacOnline">
-      <span class="nav-r2" title="R2-certified electronics recycler"><span class="dot"></span>R2 CERTIFIED</span>
-    </a>
+    <div class="nav-brand-group">
+      <a href="index.html" class="nav-brand" aria-label="Mac2MacOnline home">
+        <img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20290%2082%22%20width%3D%22196%22%20height%3D%2255%22%20aria-label%3D%22Mac2MacOnline%20logo%22%3E%0A%20%20%3Cg%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2CHelvetica%2CArial%2Csans-serif%22%3E%0A%20%20%20%20%3Ctext%20x%3D%220%22%20y%3D%2244%22%20font-size%3D%2242%22%20font-weight%3D%22700%22%20fill%3D%22%231D1D1F%22%20letter-spacing%3D%22-1.2%22%3EMac%3Ctspan%20fill%3D%22%231F4EE8%22%3E2%3C/tspan%3EMac%3C/text%3E%0A%20%20%20%20%3Ctext%20x%3D%224%22%20y%3D%2270%22%20font-size%3D%2215%22%20font-weight%3D%22600%22%20fill%3D%22%236E6E73%22%20letter-spacing%3D%225%22%3EO%20N%20L%20I%20N%20E%3C/text%3E%0A%20%20%3C/g%3E%0A%3C/svg%3E" alt="Mac2MacOnline">
+      </a>
+      <a href="r2-certification.html" class="nav-r2" title="What is R2 certification?"><span class="dot"></span>R2 CERTIFIED</a>
+    </div>
     <div class="nav-links">
       <a href="ai-hardware.html">AI Hardware</a>
       <a href="equipment-we-buy.html">Equipment We Buy</a>
@@ -538,6 +552,7 @@ footer{background:var(--bg-alt); padding:44px 0 28px; border-top:1px solid var(-
         <h4>Asset Recovery</h4>
         <ul>
           <li><a href="asset-recovery.html">ITAD Services</a></li>
+          <li><a href="r2-certification.html">R2 Certification</a></li>
           <li><a href="sell-decommission-lots.html">Decommission Lots</a></li>
           <li><a href="sell-data-center.html">Data Center Decommission</a></li>
           <li><a href="about.html">About Mac2MacOnline</a></li>
@@ -546,19 +561,20 @@ footer{background:var(--bg-alt); padding:44px 0 28px; border-top:1px solid var(-
       <div>
         <h4>Contact</h4>
         <ul>
-          <li><a href="tel:18005556222">(800) 555-6222</a></li>
+          <li><a href="tel:15305213288">530-521-3288</a></li>
           <li><a href="mailto:sales@mac2maconline.com">sales@mac2maconline.com</a></li>
           <li><a href="contact.html">Request a Quote</a></li>
+          <li style="margin-top:6px; font-size:12.5px; color:var(--text-tertiary);">1405 Locust St, Chico, CA 95928, USA</li>
         </ul>
       </div>
     </div>
     <div class="footer-top">
       <div class="footer-brand">
-        <img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20220%2060%22%20width%3D%22120%22%20height%3D%2234%22%20aria-label%3D%22Mac2MacOnline%20logo%22%3E%0A%20%20%3Cg%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2CHelvetica%2CArial%2Csans-serif%22%20font-weight%3D%22600%22%3E%0A%20%20%20%20%3Ctext%20x%3D%220%22%20y%3D%2230%22%20font-size%3D%2226%22%20fill%3D%22%231D1D1F%22%20letter-spacing%3D%22-0.5%22%3EMac%3Ctspan%20fill%3D%22%231F4EE8%22%3E2%3C/tspan%3EMac%3C/text%3E%0A%20%20%20%20%3Ctext%20x%3D%222%22%20y%3D%2250%22%20font-size%3D%2213%22%20fill%3D%22%236E6E73%22%20letter-spacing%3D%221.5%22%20font-weight%3D%22500%22%3EO%20N%20L%20I%20N%20E%3C/text%3E%0A%20%20%3C/g%3E%0A%3C/svg%3E" alt="Mac2MacOnline">
+        <img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20290%2082%22%20width%3D%22196%22%20height%3D%2255%22%20aria-label%3D%22Mac2MacOnline%20logo%22%3E%0A%20%20%3Cg%20font-family%3D%22-apple-system%2CBlinkMacSystemFont%2CSegoe%20UI%2CHelvetica%2CArial%2Csans-serif%22%3E%0A%20%20%20%20%3Ctext%20x%3D%220%22%20y%3D%2244%22%20font-size%3D%2242%22%20font-weight%3D%22700%22%20fill%3D%22%231D1D1F%22%20letter-spacing%3D%22-1.2%22%3EMac%3Ctspan%20fill%3D%22%231F4EE8%22%3E2%3C/tspan%3EMac%3C/text%3E%0A%20%20%20%20%3Ctext%20x%3D%224%22%20y%3D%2270%22%20font-size%3D%2215%22%20font-weight%3D%22600%22%20fill%3D%22%236E6E73%22%20letter-spacing%3D%225%22%3EO%20N%20L%20I%20N%20E%3C/text%3E%0A%20%20%3C/g%3E%0A%3C/svg%3E" alt="Mac2MacOnline">
         <span>R2-certified ITAD, buying &amp; asset recovery.</span>
       </div>
       <div class="footer-links">
-        <a href="tel:18005556222">(800) 555-6222</a>
+        <a href="tel:15305213288">530-521-3288</a>
         <a href="mailto:sales@mac2maconline.com">sales@mac2maconline.com</a>
       </div>
     </div>
