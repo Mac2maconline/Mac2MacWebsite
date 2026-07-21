@@ -1,5 +1,1 @@
-User-agent: *
-Allow: /
-Disallow: /thanks.html
 
-Sitemap: https://www.mac2maconline.com/sitemap.xml
